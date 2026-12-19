@@ -1,0 +1,9 @@
+-r requirements.txt
+requests
+openpyxl
+lightgbm
+optuna
+scipy
+scikit-learn
+holidays
+matplotlib
